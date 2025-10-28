@@ -123,3 +123,7 @@ dependencies {
     }
     implementation 'org.json:json:20230227'
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
